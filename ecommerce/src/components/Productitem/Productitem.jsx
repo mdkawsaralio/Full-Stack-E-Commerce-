@@ -2,12 +2,7 @@ import React, { useContext } from "react";
 import Rating from "@mui/material/Rating";
 import Stack from "@mui/material/Stack";
 import { Link } from "react-router-dom";
-import {
-  FaRegHeart,
-  FaExchangeAlt,
-  FaExpand,
-  FaExternalLinkAlt,
-} from "react-icons/fa";
+import { FaRegHeart, FaExpand } from "react-icons/fa";
 import "./Productitem.css";
 import { MyContext } from "../../App";
 function Productitem() {
@@ -27,19 +22,11 @@ function Productitem() {
             <FaRegHeart />
           </button>
 
-          <button className="shop-product-action-btn">
-            <FaExchangeAlt />
-          </button>
-
           <button
             className="shop-product-action-btn"
             onClick={() => context.setOpenProductDetailsModal(true)}
           >
             <FaExpand />
-          </button>
-
-          <button className="shop-product-action-btn">
-            <FaExternalLinkAlt />
           </button>
         </div>
       </div>

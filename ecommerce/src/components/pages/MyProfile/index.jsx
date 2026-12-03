@@ -29,7 +29,7 @@ function Profile() {
       case "Account Overview":
         return (
           <>
-            <div className="bg-green-50 rounded-xl p-6 mb-6">
+            <div className="bg-red-50 rounded-xl p-6 mb-6">
               <h2 className="text-xl font-semibold text-gray-800">
                 Welcome back, Md. Kawsar Ali!
               </h2>
@@ -43,7 +43,7 @@ function Profile() {
               <div className="flex justify-between items-center mb-6">
                 <h3 className="text-xl font-semibold">Personal Information</h3>
 
-                <span className="flex items-center gap-2 text-green-600 bg-green-50 px-3 py-1 rounded-full text-sm">
+                <span className="flex items-center gap-2 text-red-600 bg-red-50 px-3 py-1 rounded-full text-sm">
                   <FiCheckCircle />
                   Active
                 </span>
@@ -81,7 +81,7 @@ function Profile() {
               >
                 <div className="flex justify-between items-center mb-5">
                   <h3 className="font-semibold text-lg flex items-center gap-2">
-                    <FiShield className="text-green-600" />
+                    <FiShield className="text-red-600" />
                     Account Security
                   </h3>
 
@@ -99,7 +99,7 @@ function Profile() {
               >
                 <div className="flex justify-between items-center mb-5">
                   <h3 className="font-semibold text-lg flex items-center gap-2">
-                    <FiBell className="text-green-600" />
+                    <FiBell className="text-red-600" />
                     Notifications
                   </h3>
 
@@ -130,7 +130,7 @@ function Profile() {
                 <input
                   type="text"
                   defaultValue="Md. Kawsar Ali"
-                  className="w-full border border-gray-200 rounded-lg p-3 mt-2 outline-none focus:border-green-500"
+                  className="w-full border border-gray-200 rounded-lg p-3 mt-2 outline-none focus:border-red-500"
                 />
               </div>
 
@@ -140,7 +140,7 @@ function Profile() {
                 <input
                   type="email"
                   defaultValue="kawsaralio1996@gmail.com"
-                  className="w-full border border-gray-200 rounded-lg p-3 mt-2 outline-none focus:border-green-500"
+                  className="w-full border border-gray-200 rounded-lg p-3 mt-2 outline-none focus:border-red-500"
                 />
               </div>
 
@@ -150,7 +150,7 @@ function Profile() {
                 <input
                   type="text"
                   placeholder="Enter phone number"
-                  className="w-full border border-gray-200 rounded-lg p-3 mt-2 outline-none focus:border-green-500"
+                  className="w-full border border-gray-200 rounded-lg p-3 mt-2 outline-none focus:border-red-500"
                 />
               </div>
 
@@ -160,11 +160,11 @@ function Profile() {
                 <input
                   type="text"
                   placeholder="Enter your address"
-                  className="w-full border border-gray-200 rounded-lg p-3 mt-2 outline-none focus:border-green-500"
+                  className="w-full border border-gray-200 rounded-lg p-3 mt-2 outline-none focus:border-red-500"
                 />
               </div>
 
-              <button className="bg-green-600 text-white px-6 py-3 rounded-lg hover:bg-green-700 cursor-pointer">
+              <button className="bg-red-600 text-white px-6 py-3 rounded-lg hover:bg-red-700 cursor-pointer">
                 Save Changes
               </button>
             </div>
@@ -188,7 +188,7 @@ function Profile() {
                   </p>
                 </div>
 
-                <button className="text-green-600 font-medium cursor-pointer">
+                <button className="text-red-600 font-medium cursor-pointer">
                   Change Password
                 </button>
               </div>
@@ -202,7 +202,7 @@ function Profile() {
                   </p>
                 </div>
 
-                <button className="text-green-600 font-medium cursor-pointer">
+                <button className="text-red-600 font-medium cursor-pointer">
                   Enable
                 </button>
               </div>
@@ -233,7 +233,7 @@ function Profile() {
                   type="checkbox"
                   checked={emailNotification}
                   onChange={(e) => setEmailNotification(e.target.checked)}
-                  className="w-5 h-5 accent-green-600 cursor-pointer"
+                  className="w-5 h-5 accent-red-600 cursor-pointer"
                 />
               </div>
 
@@ -250,7 +250,7 @@ function Profile() {
                   type="checkbox"
                   checked={orderNotification}
                   onChange={(e) => setOrderNotification(e.target.checked)}
-                  className="w-5 h-5 accent-green-600 cursor-pointer"
+                  className="w-5 h-5 accent-red-600 cursor-pointer"
                 />
               </div>
 
@@ -267,32 +267,9 @@ function Profile() {
                   type="checkbox"
                   checked={promoNotification}
                   onChange={(e) => setPromoNotification(e.target.checked)}
-                  className="w-5 h-5 accent-green-600 cursor-pointer"
+                  className="w-5 h-5 accent-red-600 cursor-pointer"
                 />
               </div>
-            </div>
-          </div>
-        );
-
-      // APPEARANCE
-
-      case "Appearance":
-        return (
-          <div className="border border-gray-200 rounded-xl p-6">
-            <h2 className="text-2xl font-semibold mb-6">Appearance Settings</h2>
-
-            <h3 className="font-medium mb-4">Choose your theme</h3>
-
-            <div className="flex flex-wrap gap-4">
-              <button className="border-2 border-green-600 rounded-xl p-5 w-36 cursor-pointer">
-                <div className="bg-white border border-gray-200 h-16 rounded-lg mb-3"></div>
-                <span className="font-medium">Light</span>
-              </button>
-
-              <button className="border border-gray-200 rounded-xl p-5 w-36 cursor-pointer">
-                <div className="bg-gray-900 h-16 rounded-lg mb-3"></div>
-                <span className="font-medium">Dark</span>
-              </button>
             </div>
           </div>
         );
@@ -335,15 +312,15 @@ function Profile() {
           <div className="border border-gray-200 rounded-xl p-6">
             <h2 className="text-2xl font-semibold mb-6">Billing & Plans</h2>
 
-            <div className="bg-green-50 rounded-xl p-6">
+            <div className="bg-red-50 rounded-xl p-6">
               <h3 className="font-semibold text-lg">Current Plan</h3>
 
               <p className="text-gray-600 mt-2">Free Plan</p>
 
-              <span className="text-green-600 text-sm">Active</span>
+              <span className="text-red-600 text-sm">Active</span>
             </div>
 
-            <button className="mt-6 border border-green-600 text-green-600 px-6 py-3 rounded-lg hover:bg-green-50 cursor-pointer">
+            <button className="mt-6 border border-red-600 text-red-600 px-6 py-3 rounded-lg hover:bg-red-50 cursor-pointer">
               View Plans
             </button>
           </div>
@@ -373,7 +350,7 @@ function Profile() {
                 </p>
               </div>
 
-              <button className="bg-green-600 text-white px-6 py-3 rounded-lg hover:bg-green-700 cursor-pointer">
+              <button className="bg-red-600 text-white px-6 py-3 rounded-lg hover:bg-red-700 cursor-pointer">
                 Contact Us
               </button>
             </div>
@@ -398,10 +375,10 @@ function Profile() {
               <img
                 src="/profile.jpg"
                 alt="Profile"
-                className="w-36 h-36 rounded-full object-cover border-4 border-green-100"
+                className="w-36 h-36 rounded-full object-cover border-4 border-red-100"
               />
 
-              <button className="absolute bottom-1 right-1 bg-green-600 text-white p-2.5 rounded-full border-4 border-white cursor-pointer hover:bg-green-700">
+              <button className="absolute bottom-1 right-1 bg-red-600 text-white p-2.5 rounded-full border-4 border-white cursor-pointer hover:bg-red-700">
                 <FiCamera />
               </button>
             </div>
@@ -420,7 +397,7 @@ function Profile() {
               onClick={() => setActiveTab("Account Overview")}
               className={`w-full flex items-center gap-4 px-4 py-3 rounded-lg text-left cursor-pointer ${
                 activeTab === "Account Overview"
-                  ? "bg-green-50 text-green-700 font-semibold"
+                  ? "bg-red-50 text-red-700 font-semibold"
                   : "text-gray-600 hover:bg-gray-100"
               }`}
             >
@@ -432,7 +409,7 @@ function Profile() {
               onClick={() => setActiveTab("Personal Information")}
               className={`w-full flex items-center gap-4 px-4 py-3 rounded-lg text-left cursor-pointer ${
                 activeTab === "Personal Information"
-                  ? "bg-green-50 text-green-700 font-semibold"
+                  ? "bg-red-50 text-red-700 font-semibold"
                   : "text-gray-600 hover:bg-gray-100"
               }`}
             >
@@ -444,7 +421,7 @@ function Profile() {
               onClick={() => setActiveTab("Security")}
               className={`w-full flex items-center gap-4 px-4 py-3 rounded-lg text-left cursor-pointer ${
                 activeTab === "Security"
-                  ? "bg-green-50 text-green-700 font-semibold"
+                  ? "bg-red-50 text-red-700 font-semibold"
                   : "text-gray-600 hover:bg-gray-100"
               }`}
             >
@@ -456,7 +433,7 @@ function Profile() {
               onClick={() => setActiveTab("Notifications")}
               className={`w-full flex items-center gap-4 px-4 py-3 rounded-lg text-left cursor-pointer ${
                 activeTab === "Notifications"
-                  ? "bg-green-50 text-green-700 font-semibold"
+                  ? "bg-red-50 text-red-700 font-semibold"
                   : "text-gray-600 hover:bg-gray-100"
               }`}
             >
@@ -465,22 +442,10 @@ function Profile() {
             </button>
 
             <button
-              onClick={() => setActiveTab("Appearance")}
-              className={`w-full flex items-center gap-4 px-4 py-3 rounded-lg text-left cursor-pointer ${
-                activeTab === "Appearance"
-                  ? "bg-green-50 text-green-700 font-semibold"
-                  : "text-gray-600 hover:bg-gray-100"
-              }`}
-            >
-              <FiSun className="text-xl" />
-              Appearance
-            </button>
-
-            <button
               onClick={() => setActiveTab("Privacy")}
               className={`w-full flex items-center gap-4 px-4 py-3 rounded-lg text-left cursor-pointer ${
                 activeTab === "Privacy"
-                  ? "bg-green-50 text-green-700 font-semibold"
+                  ? "bg-red-50 text-red-700 font-semibold"
                   : "text-gray-600 hover:bg-gray-100"
               }`}
             >
@@ -492,7 +457,7 @@ function Profile() {
               onClick={() => setActiveTab("Billing & Plans")}
               className={`w-full flex items-center gap-4 px-4 py-3 rounded-lg text-left cursor-pointer ${
                 activeTab === "Billing & Plans"
-                  ? "bg-green-50 text-green-700 font-semibold"
+                  ? "bg-red-50 text-red-700 font-semibold"
                   : "text-gray-600 hover:bg-gray-100"
               }`}
             >
@@ -504,7 +469,7 @@ function Profile() {
               onClick={() => setActiveTab("Help & Support")}
               className={`w-full flex items-center gap-4 px-4 py-3 rounded-lg text-left cursor-pointer ${
                 activeTab === "Help & Support"
-                  ? "bg-green-50 text-green-700 font-semibold"
+                  ? "bg-red-50 text-red-700 font-semibold"
                   : "text-gray-600 hover:bg-gray-100"
               }`}
             >
@@ -515,7 +480,7 @@ function Profile() {
             {/* LOGOUT */}
 
             <div className="pt-4">
-              <button className="w-full flex items-center justify-center gap-3 border border-green-200 text-green-600 rounded-lg py-3 hover:bg-green-50 cursor-pointer">
+              <button className="w-full flex items-center justify-center gap-3 border border-red-200 text-red-600 rounded-lg py-3 hover:bg-red-50 cursor-pointer">
                 <FiLogOut />
                 Logout
               </button>
@@ -541,7 +506,7 @@ function Profile() {
 
             <button
               onClick={() => setActiveTab("Personal Information")}
-              className="flex items-center justify-center gap-2 border border-green-600 text-green-600 px-5 py-3 rounded-lg hover:bg-green-50 transition cursor-pointer"
+              className="flex items-center justify-center gap-2 border border-red-600 text-red-600 px-5 py-3 rounded-lg hover:bg-red-50 transition cursor-pointer"
             >
               <FiEdit2 />
               Edit Profile
